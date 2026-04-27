@@ -23,6 +23,8 @@ pip install azure-ai-translation-text python-dotenv requests
 ```
 
 ### 3. Create a `.env` file
+<img width="1903" height="826" alt="image" src="https://github.com/user-attachments/assets/41a9acbe-b1b3-49db-9354-0da060b796dd" />
+
 ```
 AZURE_TRANSLATOR_KEY=your_key_here
 AZURE_TRANSLATOR_ENDPOINT=https://api.cognitive.microsofttranslator.com
